@@ -1,0 +1,1 @@
+Welcome to the GO2 wiki!
