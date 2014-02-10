@@ -10,4 +10,7 @@ Going forward we are likely to consolidate on using Amazon's SNS service.
 
 http://aws.amazon.com/sns/
 
-But, we haven't started with them yet.  
+
+***
+
+Also: https://www.nexmo.com/
