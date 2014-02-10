@@ -13,4 +13,6 @@ http://aws.amazon.com/sns/
 
 ***
 
-Also: https://www.nexmo.com/
+Also:
+https://www.nexmo.com/
+http://www.panaceamobile.com/ (south africa!)
