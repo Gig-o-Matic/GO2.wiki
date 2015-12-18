@@ -2,7 +2,9 @@
 
 1. Get and install git (used for source control) if you don't have it already.
 In a terminal, cd to whatever parent dir you want, and then run
+
     git clone https://github.com/SecondLiners/GO2.git
+
 this will put a GO2 directory under that parent folder.
 
 2. Get the Anaconda distribution of Python from https://www.continuum.io/downloads - get Python version 2.7 (we will be using its package manager and in general don't trust the one built into Macs ;-) and install it. (After installation running 
