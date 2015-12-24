@@ -1,3 +1,5 @@
+This is the punch list of new features under construction (or at least consideration). Also look at the 'issues' list.
+
 ## Forums
 * ~~reimplement 'comments' as per-gig forum~~
 * ~~add forums to view all per-gig comments~~
