@@ -1,4 +1,4 @@
-Forums
+## Forums
 * ~~reimplement 'comments' as per-gig forum~~
 * ~~add forums to view all per-gig comments~~
     * hide archived gigs from forum
@@ -15,5 +15,10 @@ Forums
     * clean up forum page UI
 * email stuff
     * email members when
-        * a new post appears in any topic
-        * a new topic appears
+        * a new post appears in any topic (option)
+        * a new post appears in any topic I've previously posted to (option)
+        * a new topic appears in my bands or any public forum (option)
+    * provide link to gig, topic
+
+
+## Email
