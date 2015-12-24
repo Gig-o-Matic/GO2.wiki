@@ -7,8 +7,8 @@ This is the punch list of new features under construction (or at least considera
 * ~~add forum topics not linked to a gig~~
     * add description for topics to be displayed on the topic page
 * ~~implement pinning~~
-    * ~~ of topics to the top of a forum~~
-    * ~~ of posts to the top of a topic~~
+    * ~~of topics to the top of a forum~~
+    * ~~of posts to the top of a topic~~
 * ~~implement public forums~~
     * ~~build admin page to add/delete forums~~
 * admin stuff
