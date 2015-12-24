@@ -19,6 +19,14 @@
         * a new post appears in any topic I've previously posted to (option)
         * a new topic appears in my bands or any public forum (option)
     * provide link to gig, topic
+    * look at email entry - email topics/posts to forums
 
 
 ## Email
+* implement queueing/digest
+    * for every member, implement a single text document for content and a list of subjects
+        * append as new stuff comes up - add an <href #> for indexing?
+        * construct a table-of-contents from the list of subjects
+    * want to deal with HTML mail or just plain text for now?
+    * make receiving a digest the default?
+* add gig yes/no links in email so one click registers whether you can do it
