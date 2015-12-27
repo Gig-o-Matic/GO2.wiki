@@ -15,6 +15,8 @@ This is the punch list of new features under construction (or at least considera
     * build ui for deleting topics/posts
     * make sure superuser has access to all band forums/topics
     * clean up forum page UI
+* band admin stuff
+    * let band admins disable forums for their bands (but public forums still available)
 * email stuff
     * email members when
         * a new post appears in any topic (option)
