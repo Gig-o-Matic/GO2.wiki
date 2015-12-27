@@ -33,4 +33,4 @@ This is the punch list of new features under construction (or at least considera
         * construct a table-of-contents from the list of subjects
     * want to deal with HTML mail or just plain text for now?
     * make receiving a digest the default?
-* add gig yes/no links in email so one click registers whether you can do it
+* add gig yes/no links in gig email so one click registers whether you can do it
