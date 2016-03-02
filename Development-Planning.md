@@ -35,3 +35,7 @@ This is the punch list of new features under construction (or at least considera
     * make receiving a digest the default?
 * add gig yes/no links in gig email so one click registers whether you can do it
     * implement handlers for special urls encoding the gig id, the user id, and the response. Is there a secure way to do this? Just stringing together the user ID and the gig ID doesn't seem so - anyone could mess with it. Maybe there's a way to encode it with some code that's secret to the app? (But it's in github...)
+
+## Reminding
+* think about reminder emails to members who haven't registered?
+* think about 'points' system or tracking time-to-response? post 'top 10' and/or 'bottom 10' statistics?
