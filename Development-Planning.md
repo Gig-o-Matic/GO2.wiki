@@ -34,7 +34,7 @@ This is the punch list of new features under construction (or at least considera
     * want to deal with HTML mail or just plain text for now?
     * make receiving a digest the default?
 * add gig yes/no links in gig email so one click registers whether you can do it
-    * implement handlers for special urls encoding the gig id, the user id, and the response. Is there a secure way to do this? Just stringing together the user ID and the gig ID doesn't seem so - anyone could mess with it. Maybe there's a way to encode it with some code that's secret to the app? (But it's in github...)
+    * implement handlers for special urls encoding the gig id, the user id, and the response. Is there a secure way to do this? Just stringing together the user ID and the gig ID doesn't seem so - anyone could mess with it. Maybe there's a way to encode it with some code that's secret to the app? (But it's in github...) - http://docs.python-guide.org/en/latest/scenarios/crypto/
 
 ## Reminding
 * think about reminder emails to members who haven't registered?
