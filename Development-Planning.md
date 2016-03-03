@@ -11,6 +11,9 @@ This is the punch list of new features under construction (or at least considera
     * ~~of posts to the top of a topic~~
 * ~~implement public forums~~
     * ~~build admin page to add/delete forums~~
+* contents
+    * escape HTML
+    * add embedding of pictures like band pages do?
 * admin stuff
     * build ui for deleting topics/posts
     * make sure superuser has access to all band forums/topics
