@@ -36,8 +36,8 @@ This is the punch list of new features under construction (or at least considera
         * construct a table-of-contents from the list of subjects
     * want to deal with HTML mail or just plain text for now?
     * make receiving a digest the default?
-* add gig yes/no links in gig email so one click registers whether you can do it
-    * implement handlers for special urls encoding the gig id, the user id, and the response. Is there a secure way to do this? Just stringing together the user ID and the gig ID doesn't seem so - anyone could mess with it. Maybe there's a way to encode it with some code that's secret to the app? (But it's in github...so the secret needs to be unique, in the database, with an admin page) - http://bityard.blogspot.com/2010/10/symmetric-encryption-with-pycrypto-part.html
+* ~add gig yes/no links in gig email so one click registers whether you can do it
+    * implement handlers for special urls encoding the gig id, the user id, and the response. Is there a secure way to do this? Just stringing together the user ID and the gig ID doesn't seem so - anyone could mess with it. Maybe there's a way to encode it with some code that's secret to the app? (But it's in github...so the secret needs to be unique, in the database, with an admin page) - http://bityard.blogspot.com/2010/10/symmetric-encryption-with-pycrypto-part.html~
 
 ## Reminding
 * think about reminder emails to members who haven't registered?
