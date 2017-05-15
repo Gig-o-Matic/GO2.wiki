@@ -17,3 +17,5 @@ Info on [[Performance Optimization]]
 [[Development Planning]]
 
 [[Random Technology Stuff]]
+
+[[Performance and Cost]]
