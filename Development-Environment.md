@@ -1,30 +1,57 @@
-(These instructions may be a little OSX centric.)
+Note: These instructions may written from a MacOS perspective. Adjustments may be necessary for other operating systems.
 
-1. Get and install git (used for source control) if you don't have it already.
-In a terminal, cd to whatever parent dir you want, and then run
-`    git clone https://github.com/SecondLiners/GO2.git`
-this will put a GO2 directory under that parent folder.
+## 1. Check out the application code
 
-2. Get the Anaconda distribution of Python from https://www.continuum.io/downloads - get Python version 2.7 (we will be using its package manager and in general don't trust the one built into Macs ;-) and install it. (After installation running 
-`    which python`
-should prove you are running the anaconda version.)
+Check out this [Gig-O-Matic repository](https://github.com/SecondLiners/GO2).  If you are not familiar with Git, check out the [Github getting started instructions](https://help.github.com/articles/set-up-git/)
 
-3. Download and install Google App Engine SDK for Python:
+For example:
+`git clone https://github.com/SecondLiners/GO2.git`
+
+## 2. Install Python 2.7.
+
+The maintainers recommend the [Anaconda distribution](https://www.continuum.io/downloads). We will be using its package manager to avoid mixing package versions with other projects. After installation, you can verify that you are running the correct Python version by running `which python`.
+
+## 3. Install Google App Engine SDK for Python
+
 https://cloud.google.com/appengine/downloads#Google_App_Engine_SDK_for_Python
 
-4. Once Google App Engine installed and running, hit plus at the bottom to create your local development instance of gig-o-matic. Enter "GO2" as the Application ID, and the Application Directory should be the parent directory (not the GO2 folder itself) Take note of the Port (where you'll connect to the app, 8080 by default) and the Admin Port (where you connect to app engine service, 8000 by default) and/or change the ports if you like.
+## 4. Create your local development instance
 
-5. One development task to run before testing out your local instance - gig-o-matic uses Babel to cover i18n translation etc, and you need to explicitly compile those messages at the start (and later, if you change/add to the message set). From a terminal, change to the GO2 directory and run
-`    pybabel compile -f -d ./locale`
-(???:do we need to install pybabel via conda ???)
+Boot the Google App Engine development instance:
 
-6. Once that is done, you should be able to go to http://localhost:8080/ (or wherever) and see the login screen. Go ahead and create a user account for your main user (lets call that user Jane). 
+`dev_appserver.py app.yaml`
 
-7. Once you've created an account for Jane, we need to both set her as verified and as a superuser (so she can create bands) Go to the admin tools at http://localhost:8000/ and click Datastore Viewer. Select Entity Kind "Member" and then click "List Entities". Click the key for Jane, go down and set "is_superuser" to true and then "verified" to true, and click "Save Changes"
+By default, the application will be running on http://localhost:8080. Additionally, the Google App Engine admin interface will be running on http://localhost:8000.
 
-8. Log in as Jane and you should see an "Admin" selection in the top menu. Go to "Band Admin" and "Add a Band", edit the appropriate fields, and then hit Save. 
+## 5. Compile translation files
+
+Gig-o-matic uses Babel to handle i18n translation. You need to explicitly compile those messages at the start, and again whenever you change/add to the message set. Compiling i18n is done like this:
+
+`pybabel compile -f -d ./locale`
+
+(???:do we need to install babel via conda ???)
+
+## 6. Browse the development site
+
+Go to http://localhost:8080/ (or wherever) and you should see the login screen. Create a user account for your main user (lets call that user Jane). 
+
+## 7. Activate user and grant admin
+
+Once you've created an account for Jane, we need to both set her as verified and as a superuser, so she can create bands:
+* Go to the admin tools at http://localhost:8000/ and click Datastore Viewer
+* Select Entity Kind "Member"
+* Click "List Entities"
+* Click the key for Jane
+* Set `is_superuser` to true and then `verified` to true
+* Click "Save Changes"
+
+## 8. Log in as Jane
+
+You should see an "Admin" selection in the top menu. Go to "Band Admin" and "Add a Band", edit the appropriate fields, and then hit Save. 
 (???:whats clid--just some id? can it have spaces etc? ???)
 Then go to Jane's profile and have her add herself to the new band, then go to the band's page using the link in the profile and accept the membership.
+
+Congratulations! Gig-o-matic is now set up and ready for use!
 
 Some of the tools used:
 * Python 2.7
