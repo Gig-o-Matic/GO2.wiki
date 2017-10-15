@@ -38,14 +38,28 @@ Go to http://localhost:8080/ (or wherever) and you should see the login screen. 
 ## 7. Activate user and grant admin
 
 Once you've created an account for Jane, we need to both set her as verified and as a superuser, so she can create bands:
-* Go to the admin tools at http://localhost:8000/ and click Datastore Viewer
+* Go to the admin tools at http://localhost:8000/ and click "Datastore Viewer"
 * Select Entity Kind "Member"
 * Click "List Entities"
 * Click the key for Jane
 * Set `is_superuser` to true and then `verified` to true
 * Click "Save Changes"
 
-## 8. Log in as Jane
+## 8. Set a crypto key
+
+This key is used to protect the auth tokens generated for links sent via email.  The key is stored inside of Google AppEngine. To set a key, do the following:
+
+* Go to the admin tools at http://localhost:8000/ and click "Interactive Console"
+* Paste the following block into the text box:
+    ```Python
+    from crypto_db import set_cryptokey
+    set_cryptokey("A" * 16)
+    ```
+* Click `Execute`
+
+Note that if you want to change the crypto key, it must be of a fixed length: either 16, 24, or 32 bytes long.
+
+## 9. Log in as Jane
 
 You should see an "Admin" selection in the top menu. Go to "Band Admin" and "Add a Band", edit the appropriate fields, and then hit Save. 
 (???:whats clid--just some id? can it have spaces etc? ???)
