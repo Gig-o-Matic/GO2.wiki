@@ -21,3 +21,5 @@ Info on [[Performance Optimization]]
 [[Performance and Cost]]
 
 [[Thoughts on moving away from GAE]]
+
+[[Adding a RESTful API]]
