@@ -21,11 +21,12 @@ auth=<the key>
 ### https://www.gig-o-matic.com/api/agenda
 
 In return will come a json structure:
->    {
->        "weighin_plans": [<plan>],
->        "upcoming_plans": [<plan>]
->    }
-
+```
+    {
+        "weighin_plans": [<plan>],
+        "upcoming_plans": [<plan>]
+    }
+```
 where <plan> is a json structure:
 {
     "date": "2018/11/01 00:00",
