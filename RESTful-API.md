@@ -39,7 +39,7 @@ where <plan> is a json structure:
     "date": string describing the date of the gig,
     "band": string containing ID of the band, which can be used to get more information through the 'band' endpoint
     "title": string containing title of the gig,
-    "time": string containing the call time of the gig, or start time if there is no call time, or empty string if neither is set,
+    "time": string containing the call time of the gig, or start time if there is no call time, or empty string if neither is set
     "id": string containing ID of the gig, which can be used to get more information through the "gig" endpoint
 }
 ```
