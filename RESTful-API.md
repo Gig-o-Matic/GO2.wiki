@@ -36,11 +36,11 @@ In return will come a json structure:
 where <plan> is a json structure:
 ```
 {
-    "date": "2018/11/01 00:00",
-    "band": "ag9kZXZ-Z2lnLW8tbWF0aWNyIwsSBEJhbmQiCGJhbmRfa2V5DAsSBEJhbmQYgICAgMDugQoM",
-    "title": "baboom",
-    "time": "6:00pm",
-    "id": "ag9kZXZ-Z2lnLW8tbWF0aWNyMwsSBEJhbmQiCGJhbmRfa2V5DAsSBEJhbmQYgICAgMDugQoMCxIDR2lnGICAgIDAp4wKDA"
+    "date": string describing the date of the gig,
+    "band": string containing ID of the band, which can be used to get more information through the 'band' endpoint
+    "title": string containing title of the gig,
+    "time": string containing the call time of the gig, or start time if there is no call time, or empty string if neither is set,
+    "id": string containing ID of the gig, which can be used to get more information through the "gig" endpoint
 }
 ```
 return status:
