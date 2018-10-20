@@ -22,4 +22,4 @@ Info on [[Performance Optimization]]
 
 [[Thoughts on moving away from GAE]]
 
-[[Adding a RESTful API]]
+[[RESTful API]]
