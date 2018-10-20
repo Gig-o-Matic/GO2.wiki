@@ -22,12 +22,13 @@ auth=<the key>
 
 In return will come a json structure:
 ```
-    {
-        "weighin_plans": [<plan>],
-        "upcoming_plans": [<plan>]
-    }
+{
+    "weighin_plans": [<plan>],
+    "upcoming_plans": [<plan>]
+}
 ```
 where <plan> is a json structure:
+```
 {
     "date": "2018/11/01 00:00",
     "band": "ag9kZXZ-Z2lnLW8tbWF0aWNyIwsSBEJhbmQiCGJhbmRfa2V5DAsSBEJhbmQYgICAgMDugQoM",
@@ -35,7 +36,7 @@ where <plan> is a json structure:
     "time": "6:00pm",
     "id": "ag9kZXZ-Z2lnLW8tbWF0aWNyMwsSBEJhbmQiCGJhbmRfa2V5DAsSBEJhbmQYgICAgMDugQoMCxIDR2lnGICAgIDAp4wKDA"
 }
-
+```
 return status:
 200 = request succeeded
 401 = authentication failed
