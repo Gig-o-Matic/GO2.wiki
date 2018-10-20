@@ -10,7 +10,7 @@ password: the users's password
 
 In return, one cookie will be returned, which can be found in the body in the 'set-cookie' parameter.
 ```
-auth=_the authentication key_
+auth=<the authentication key>
 ```
 
 return status:
