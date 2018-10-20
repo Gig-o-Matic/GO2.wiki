@@ -12,8 +12,10 @@ In return, one cookie will be returned, which can be found in the body in the 's
 auth=<the authentication key>
 
 return status:
+```
 200 = authentication OK
 401 = authentication failure
+```
 
 In future calls, include the authentication key as a 'set-cookie' parameter in the header:
 auth=<the key>
@@ -38,6 +40,8 @@ where <plan> is a json structure:
 }
 ```
 return status:
+```
 200 = request succeeded
 401 = authentication failed
 404 = unknown endpoint
+```
