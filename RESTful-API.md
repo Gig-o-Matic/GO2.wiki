@@ -9,7 +9,9 @@ email: the user's email
 password: the users's password
 
 In return, one cookie will be returned, which can be found in the body in the 'set-cookie' parameter.
+```
 auth=<the authentication key>
+```
 
 return status:
 ```
@@ -18,7 +20,9 @@ return status:
 ```
 
 In future calls, include the authentication key as a 'set-cookie' parameter in the header:
+```
 auth=<the key>
+```
 
 ### https://www.gig-o-matic.com/api/agenda
 
