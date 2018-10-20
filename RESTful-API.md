@@ -10,7 +10,7 @@ password: the users's password
 
 In return, one cookie will be returned, which can be found in the body in the 'set-cookie' parameter.
 ```
-auth=<the authentication key>
+auth=_the authentication key_
 ```
 
 return status:
@@ -29,11 +29,11 @@ auth=<the key>
 In return will come a json structure:
 ```
 {
-    "weighin_plans": [<plan>],
-    "upcoming_plans": [<plan>]
+    "weighin_plans": [_plan_],
+    "upcoming_plans": [_plan_]
 }
 ```
-where <plan> is a json structure:
+where _plan_ is a json structure:
 ```
 {
     "date": string describing the date of the gig,
