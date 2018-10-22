@@ -23,14 +23,15 @@ In future calls, include the authentication key as a 'set-cookie' parameter in t
 ```
 auth=<the authentication key>
 ```
-### https://www.gig-o-matic.com/api/logout
 
-To log out of the gig-o-matic session, use the logout endpoint. This will invalidate the authorization cookie.
+### http://www.gig-o-matic.com/api/logout (NOT YET AVAILABLE)
 
-return sttus:
+Hit the logout endpoint to log out of the gig-o-matic. This will invalidate the authorization cookie.
+
+return status:
 ```
-200 = logout OK
-401 = authentication failure - the cookie passed in doesn't correspond to a currently authorized user
+200: logout successful
+401: authentication failed (the cookie does not correspond to an active session)
 ```
 
 ### https://www.gig-o-matic.com/api/agenda
