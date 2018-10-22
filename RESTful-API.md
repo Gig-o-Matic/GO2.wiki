@@ -24,18 +24,7 @@ In future calls, include the authentication key as a 'set-cookie' parameter in t
 auth=<the authentication key>
 ```
 
-### https://www.gig-o-matic.com/api/logout (NOT YET AVAILABLE)
-
-To end the gig-o-matic session, POST to the logout endpoint. This will invalidate the authorization cookie.
-
-return status:
-```
-200 = logout OK
-401 = authentication failure
-```
-
 ## Accessing Gigs
-
 ### https://www.gig-o-matic.com/api/agenda
 
 In return will come a json structure:
