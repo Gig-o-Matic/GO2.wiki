@@ -23,7 +23,7 @@ In future calls, include the authentication key as a 'set-cookie' parameter in t
 ```
 auth=<the authentication key>
 ```
-### https://www.gig-o-matic.com/api/logout
+### https://www.gig-o-matic.com/api/logout - NOT YET IMPLEMENTED
 
 If you're no longer interested in remaining logged in, POST to the logout endpoint. This will invalidate the auth cookie, so will require the login endpoint to be used before future requests.
 
