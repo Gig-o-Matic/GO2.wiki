@@ -23,7 +23,6 @@ In future calls, include the authentication key as a 'set-cookie' parameter in t
 ```
 auth=<the authentication key>
 ```
-
 ## Accessing Gigs
 ### https://www.gig-o-matic.com/api/agenda
 
