@@ -57,6 +57,7 @@ _gig_info_ is a json structure describing the gig:
     "band": string containing ID of the band, which can be used to get more information through the 'band' endpoint
     "title": string containing title of the gig,
     "time": string containing the call time of the gig, or start time if there is no call time, or empty string if neither is set
+    "status": integer containing 0 if the gig status is unconfirmed, or see [here](https://github.com/SecondLiners/GO2/blob/e8c102a87d62ec909c0143b853e5141f258c922d/gig.py#L62) for other status possibilities
     "id": string containing ID of the gig, which can be used to get more information through the "gig" endpoint
 }
 ```
