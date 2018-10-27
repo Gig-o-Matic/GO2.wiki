@@ -77,3 +77,43 @@ return status:
 401 = authentication failed
 404 = unknown endpoint
 ```
+
+## Bands
+
+### https://www.gig-o-matic.com/api/band/id (COMING SOON)
+
+## Gigs
+
+### https://www.gig-o-matic.com/api/agenda (COMING SOON)
+
+### https://www.gig-o-matic.com/api/plan/id
+GET with _ID_ set to a plan ID returned in the _plan_info_ part of an agenda _info_ structure
+
+Returns a json structure equivalent to the _plan_ part of an agenda _info_ structure, but without the _id_ parameter
+
+return status:
+```
+200 = request succeeded
+401 = authentication failed
+404 = unknown plan ID or attribute
+```
+
+### https://www.gig-o-matic.com/api/plan/id/attr/newvalue
+PUT with _id_ set to a value from the _plan_ part of an agenda _info_ structure
+
+_attr_ one of \["value","feedback_value","comment","section"]
+
+for "value", _newvalue_ must be an integer indexing the possibilities for _value_
+
+for "comment", _newvalue_ is a string
+
+for "section", _newvalue_ is a section id as returned in the _sections_ part of a _band_ structure
+
+Returns a json structure equivalent to the _plan_ part of an agenda _plan_info_ structure, but does not return the _id_ value (since it's already part of the request).
+
+return status:
+```
+200 = request succeeded
+401 = authentication failed
+404 = unknown plan ID or attribute
+```
