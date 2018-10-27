@@ -82,7 +82,7 @@ return status:
 
 ### https://www.gig-o-matic.com/api/band/id (COMING SOON)
 
-## Gigs
+## Plans
 
 ### https://www.gig-o-matic.com/api/agenda (COMING SOON)
 
