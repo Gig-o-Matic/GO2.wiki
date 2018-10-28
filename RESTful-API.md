@@ -58,6 +58,7 @@ _gig_info_ is a json structure describing the gig:
     "title": string containing title of the gig,
     "time": string containing the call time of the gig, or start time if there is no call time, or empty string if neither is set
     "status": integer containing 0 if the gig status is unconfirmed, or see [here](https://github.com/SecondLiners/GO2/blob/e8c102a87d62ec909c0143b853e5141f258c922d/gig.py#L62) for other status possibilities
+    "band": string containing ID of the band, which can be used to get more information through the "band" endpoint
     "id": string containing ID of the gig, which can be used to get more information through the "gig" endpoint
 }
 ```
@@ -80,14 +81,54 @@ return status:
 
 ## Bands
 
-### https://www.gig-o-matic.com/api/band/id (COMING SOON)
+### https://www.gig-o-matic.com/api/band/id
+GET with _id_ set to a band ID e.g. returned in the _gig_info_ part of an agenda _info_ structure
+
+Returns a json structure describing the band:
+```
+    "name": string containing the band of the band
+    "shortname": string containing the "short name" of the band
+    "description": string containing the description of the band
+    "plan_feedback": if the band uses the secondary feedback popup, this is the set of options as a list of strings
+    "simple_planning": true if the band uses "simple planning" which requires only plan values 1, 3, and 5
+    "sections": a list containing _section_ descriptions
+```
+where a _section_ description is a structure:
+```
+    "name": string containing the name of the section
+    "id": id of the section which can be used to reference it in other endpoints
+```
+
+## Gigs
+
+### https://www.gig-o-matic.com/api/gig/id
+GET with _id_ set to a gig ID e.g. returned in the _gig_info_ part of an agenda _info_ structure
+
+Returns a json structure:
+```
+    "status": an integer describing the status of the gig as defined [here](https://github.com/SecondLiners/GO2/blob/2106332d7b63fcb20f58b270cbe1349513c68ede/gig.py#L64)
+    "title": string containing the title of the gig
+    "calltime": string containing the call time of the gig.
+    "paid": string containing whatever is in the gig's "pay info" field
+    "setlist": string containing whatever is in the gig's "setlist" field
+    "band": string containing the id of the band, which can be used to reference the band in other endpoints
+    "contact": string containing the id of the contact if there is one - this is an id that can be used with other endpoints
+    "settime": string containing the gig's set time
+    "details": string containing whatever is in the gig's "details" field
+    "address": string containing whatever is in the gig's "address" field
+    "date": string representing the date of the gig
+    "is_in_trash": true if the gig has been put in the trash
+    "postgig": string containing whatever is in the gig's "post-gig plans" field
+    "endtime": string containing the gig's end time
+    "dress": string containing whatever is in the gig's "dress" field
+    "leader": string containing the name of the leader as set in the gig's "leader" field. NOT a member id.
+
+```
 
 ## Plans
 
-### https://www.gig-o-matic.com/api/agenda (COMING SOON)
-
 ### https://www.gig-o-matic.com/api/plan/id
-GET with _ID_ set to a plan ID returned in the _plan_info_ part of an agenda _info_ structure
+GET with _id_ set to a plan ID e.g. returned in the _plan_info_ part of an agenda _info_ structure
 
 Returns a json structure equivalent to the _plan_ part of an agenda _info_ structure, but without the _id_ parameter
 
