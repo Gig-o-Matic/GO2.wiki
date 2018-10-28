@@ -98,6 +98,12 @@ where a _section_ description is a structure:
     "name": string containing the name of the section
     "id": id of the section which can be used to reference it in other endpoints
 ```
+return status:
+```
+200 = request succeeded
+401 = authentication failed
+404 = unknown plan ID or attribute
+```
 
 ## Gigs
 
@@ -122,7 +128,12 @@ Returns a json structure:
     "endtime": string containing the gig's end time
     "dress": string containing whatever is in the gig's "dress" field
     "leader": string containing the name of the leader as set in the gig's "leader" field. NOT a member id.
-
+```
+return status:
+```
+200 = request succeeded
+401 = authentication failed
+404 = unknown plan ID or attribute
 ```
 
 ## Plans
