@@ -153,19 +153,30 @@ return status:
 ### https://www.gig-o-matic.com/api/plan/id/attr/newvalue
 PUT with _id_ set to a value from the _plan_ part of an agenda _info_ structure
 
-_attr_ one of \["value","feedback_value","comment","section"]
+_attr_ one of \["value","feedback_value","section"]
 
-for "value", _newvalue_ must be an integer indexing the possibilities for _value_
-
-for "comment", _newvalue_ is a string
+for "value" or "feedback_value", _newvalue_ must be an integer indexing the possibilities for _value_
 
 for "section", _newvalue_ is a section id as returned in the _sections_ part of a _band_ structure
-
-Returns a json structure equivalent to the _plan_ part of an agenda _plan_info_ structure, but does not return the _id_ value (since it's already part of the request).
 
 return status:
 ```
 200 = request succeeded
+401 = authentication failed
+404 = unknown plan ID or attribute
+```
+
+### https://www.gig-o-matic.com/api/plan/id/attr
+POST with _id_ set to a value from the _plan_ part of an agenda _info_ structure
+
+_attr_ one of \["comment"]
+
+The new value of the attribute is passed in the body of the request, with the key set to the name of the _attr_. For example, comment: "this is some comment" in the body will set the comment to that string.
+
+return status:
+```
+200 = request succeeded
+400 = error in the message (usually the new value isn't found in the body)
 401 = authentication failed
 404 = unknown plan ID or attribute
 ```
