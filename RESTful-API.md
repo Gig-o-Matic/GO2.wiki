@@ -169,9 +169,9 @@ return status:
 ### https://www.gig-o-matic.com/api/plan/id/attr
 POST with _id_ set to a value from the _plan_ part of an agenda _info_ structure
 
-_attr_ one of \["comment"]
+_attr_ one of \["comment","value","feedback_value","section"]
 
-The new value of the attribute is passed in the body of the request, with the key set to the name of the _attr_. For example, comment: "this is some comment" in the body will set the comment to that string.
+The new value of the attribute is passed in the body of the request, with the key set to the name of the _attr_. For example, the parameter "comment" in the body with value of "this is some comment" will set the comment to that string.
 
 return status:
 ```
