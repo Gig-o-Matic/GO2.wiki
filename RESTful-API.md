@@ -5,9 +5,10 @@ The Gig-o uses cookies for authorization - it's maybe old-school but we get it f
 
 ### https://www.gig-o-matic.com/api/authenticate
 POST with two parameters:
+```
 email: the user's email
 password: the users's password
-
+```
 In return, one cookie will be returned, which can be found in the body in the 'set-cookie' parameter.
 ```
 auth=<the authentication key>
