@@ -82,6 +82,16 @@ return status:
 
 ## Bands
 
+### https://www.gig-o-matic.com/api/bands
+GET
+
+Returns a list of json structures describing the bands to which the current member belongs, as described in the *band* endpoint below
+return status:
+```
+200 = request succeeded
+401 = authentication failed
+```
+
 ### https://www.gig-o-matic.com/api/band/id
 GET with _id_ set to a band ID e.g. returned in the _gig_info_ part of an agenda _info_ structure
 
@@ -103,7 +113,7 @@ return status:
 ```
 200 = request succeeded
 401 = authentication failed
-404 = unknown plan ID or attribute
+404 = unknown band ID or attribute
 ```
 
 ## Gigs
