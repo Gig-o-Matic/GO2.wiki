@@ -103,6 +103,11 @@ Returns a json structure describing the band:
     "plan_feedback": if the band uses the secondary feedback popup, this is the set of options as a list of strings
     "simple_planning": true if the band uses "simple planning" which requires only plan values 1, 3, and 5
     "sections": a list containing _section_ descriptions
+    "is_confirmed": a boolean describing whether the member has been confirmed as a member of the band
+    "is_multisectional": a boolean describing whether the member plays in more than one section of the band
+    "default_section": an id indicating the default section the member plays in
+    "is_occasional": a boolean describing whether the member is occasional
+    "hide_from_schedule": a boolean describing whether the member wishes to hide gigs from this band from the schedule
 ```
 where a _section_ description is a structure:
 ```
