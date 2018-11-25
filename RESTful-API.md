@@ -108,6 +108,7 @@ Returns a json structure describing the band:
     "default_section": an id indicating the default section the member plays in
     "is_occasional": a boolean describing whether the member is occasional
     "hide_from_schedule": a boolean describing whether the member wishes to hide gigs from this band from the schedule
+    "color": and int which is a zero-based index into a list of colors found in colors.py, used to distinguish bands from each other on the agenda page
 ```
 where a _section_ description is a structure:
 ```
