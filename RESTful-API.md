@@ -34,7 +34,7 @@ If you're no longer interested in remaining logged in, POST to the logout endpoi
 ```
 ## Member
 
-###https://www.gig-o-matic.com/api/member/id
+### https://www.gig-o-matic.com/api/member/id
 GET with _id_ set to a member ID
 
 Returns a json structure describing the member:
