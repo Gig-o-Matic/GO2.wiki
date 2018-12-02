@@ -32,6 +32,17 @@ If you're no longer interested in remaining logged in, POST to the logout endpoi
 200 = logout OK
 401 = authentication failure (e.g. auth token was not valid when trying to log out - agreed that this is weird)
 ```
+## Member
+
+###https://www.gig-o-matic.com/api/member/id
+GET with _id_ set to a member ID
+
+Returns a json structure describing the member:
+```
+{
+    "display_name": name of the member to display (e.g. nickname if set, otherwise name)
+}
+```
 
 ## Agenda
 
@@ -152,6 +163,23 @@ return status:
 401 = authentication failed
 404 = unknown plan ID or attribute
 ```
+### https://www.gig-o-matic.com/api/gig/plans/id
+GET with _id_ set to a gig ID e.g. returned in the _gig_info_ part of an agenda _info_ structure
+
+Returns a json structure which is a list of objects:
+```
+   "the_member_key": string containing id of member, which can be used to get the member's name
+   "the_plan": equivalent to the _plan_ part of an agenda _info_ structure
+```
+
+return status:
+```
+200 = request succeeded
+401 = authentication failed
+404 = unknown plan ID or attribute
+```
+
+
 
 ## Plans
 
@@ -197,3 +225,4 @@ return status:
 401 = authentication failed
 404 = unknown plan ID or attribute
 ```
+
