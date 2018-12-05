@@ -132,7 +132,7 @@ return status:
 401 = authentication failed
 404 = unknown band ID or attribute
 ```
-### https://www.gig-o-matic.com/band/members/id
+### https://www.gig-o-matic.com/api/band/members/id
 GET with _id_ set to a band ID e.g. returned in the _gig_info_ part of an agenda _info_ structure
 
 Returns a json structure a list of member info structures e.g. returned by the member api
