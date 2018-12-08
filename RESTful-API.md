@@ -60,6 +60,7 @@ where _info_ is a json structure:
 {
     "gig": gig_info structure,
     "plan": plan_info structure,
+    "band": simple_band_info structure
 }
 ```
 _gig_info_ is a json structure describing the gig:
@@ -83,6 +84,14 @@ _plan_info_ is a json structure describing the member's plans for the gig:
     "feedback_value": for bands that use a secondary feedback menu, this is an integer indexing into the possible values, which can be accessed through the band info endpoint; if there is no secondary menu in use, this is an empty string
     "id": string containing ID of the plan, which can be used to change the value, comment, or section
 }
+```
+_simple_band_info is a json structure describing the band:
+```
+{
+    "name": a string containing the name of the band
+    "shortname": a string containing the short name of the band, if set, otherwise empty string
+}
+```
 ```
 return status:
 ```
@@ -177,7 +186,8 @@ GET with _id_ set to a gig ID e.g. returned in the _gig_info_ part of an agenda 
 
 Returns a json structure which is a list of objects:
 ```
-   "the_member_key": string containing id of member, which can be used to get the member's name
+   "the_member_key": string containing id of member
+   "the_member_name": string containing the member's display name (name, or nickname if there is one)
    "the_plan": equivalent to the _plan_ part of an agenda _info_ structure
 ```
 
