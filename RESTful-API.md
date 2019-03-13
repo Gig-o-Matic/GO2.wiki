@@ -92,7 +92,6 @@ _simple_band_info is a json structure describing the band:
     "shortname": a string containing the short name of the band, if set, otherwise empty string
 }
 ```
-```
 return status:
 ```
 200 = request succeeded
