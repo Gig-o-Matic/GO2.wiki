@@ -28,3 +28,12 @@ This says: no matter how much traffic you think might show up, don't make (and d
 After this change, the daily rent dropped back from ~$1/day to $0.10/day.
 
 I had never thought about or played with the scaling engine before. I have people complaining about performance occasionally, which has pushed me to implement things asynchronous task queues for email, and incremental page loading like described above. I think, for now, I'd rather keep it cheap enough to be free than to boost performance, but clearly we can make that trade-off differently if we need to. There are ~1500 people using the gig-o, which is nothing in the scheme of things - more efficient code should be able to keep everyone happy.
+
+
+20190502
+I noticed that there were days when we were up to three instances - May 1 2019, for one. So I increased the max latency to 100ms in app.yaml, and limited total instances to 2.
+
+see: https://cloud.google.com/appengine/docs/standard/python/config/setting-autoscaling-params-in-explorer
+
+To see the app settings:
+https://cloud.google.com/appengine/docs/admin-api/reference/rest/v1/apps.services.versions/get?apix_params=%7B%22name%22%3A%22apps%2Fgig-o-matic%2Fservices%2Fdefault%2Fversions%2F1%22%2C%22view%22%3A%22BASIC%22%7D
