@@ -24,6 +24,17 @@ In future calls, include the authentication key as a 'set-cookie' parameter in t
 ```
 auth=<the authentication key>
 ```
+### https://www.gig-o-matic.com/api/session
+POST with no paramters
+
+This call returns 200 if there is an active session for the current user, 401 otherwise.
+
+return status:
+```
+200 = authentication OK
+401 = authentication failure
+```
+
 ### https://www.gig-o-matic.com/api/logout
 
 If you're no longer interested in remaining logged in, POST to the logout endpoint. This will invalidate the auth cookie, so will require the login endpoint to be used before future requests.
