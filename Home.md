@@ -25,3 +25,5 @@ Info on [[Performance Optimization]]
 [[Backing up the datastore]]
 
 [[RESTful API]]
+
+[Good info about unicode](https://stackoverflow.com/questions/21129020/how-to-fix-unicodedecodeerror-ascii-codec-cant-decode-byte)
