@@ -75,3 +75,4 @@ Some of the tools used:
 * pytz
 * python-dateutil
 
+For installing 2.7 on M1 mac see here: https://stackoverflow.com/questions/67380286/anaconda-channel-for-installing-python-2-7
