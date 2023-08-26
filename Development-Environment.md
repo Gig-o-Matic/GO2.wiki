@@ -29,7 +29,7 @@ Gig-o-matic uses Babel to handle i18n translation. You need to explicitly compil
 
 `pybabel compile -f -d ./locale`
 
-(???:do we need to install babel via conda ???)
+(use pip install Babel)
 
 ## 6. Browse the development site
 
