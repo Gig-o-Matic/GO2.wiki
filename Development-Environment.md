@@ -11,6 +11,8 @@ For example:
 
 The maintainers recommend the [Anaconda distribution](https://www.continuum.io/downloads). We will be using its package manager to avoid mixing package versions with other projects. After installation, you can verify that you are running the correct Python version by running `which python`.
 
+Also install a couple of libraries using pip: Babel and pycrypto
+
 ## 3. Install Google App Engine SDK for Python
 
 https://cloud.google.com/appengine/downloads#Google_App_Engine_SDK_for_Python
